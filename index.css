@@ -1,0 +1,48 @@
+body{
+    margin: 0px;
+}
+main{
+        margin:0px
+    }
+
+    .navboy ul{
+        padding: 10px;
+        margin: 0px;
+        list-style-type: none;
+        overflow: hidden;
+        background-color: black;
+
+
+    }
+    .navboy a{
+        color: white;
+        text-decoration: none;
+        display: block;
+        float: center;
+        align-items: center;
+        text-align: center;
+        font-size:30px ;
+
+    }
+    .navboy a:hover{
+        background-color: rgb(117, 117, 117);
+    }
+    p{
+        font-family: 'Courier New', monospace;
+        font-size: 25px;
+        color: white;
+    }
+
+h1{
+    color: white;
+    font-size: 35px;
+}
+a{
+    color: white;
+    font-size: 30px;
+}
+
+video{
+    width: 860px;
+    height: 860px;
+}
